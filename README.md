@@ -6,7 +6,7 @@ This repository contains some methods to disassemble and deobfuscate discord mal
 https://gofile.io/d/g2wmP3M4
 
 ```cmd
-python deobf.py [yourfile.exe]
+python deobf.py [blankgrabber.exe]
 ```
 
 You can also directly analyze it from a external source
