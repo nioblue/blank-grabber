@@ -4,7 +4,6 @@ This repository contains some methods to disassemble and deobfuscate discord mal
 
 ## Usage
 https://gofile.io/d/33kMe5w2
-Open cmd.exe (or powershell idfk) and type this in the SAME directory as the script
 
 ```cmd
 python deobf.py [yourfile.exe]
