@@ -1,4 +1,4 @@
-# Grabbers Deobfuscator
+# blank grabber
 
 This repository contains some methods to disassemble and deobfuscate discord malwares (Blank, and others). It will give you the webhook and validate it if it found one.
 
