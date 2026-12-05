@@ -3,7 +3,7 @@
 This repository contains some methods to disassemble and deobfuscate discord malwares (Blank, and others). It will give you the webhook and validate it if it found one.
 
 ## Usage
-
+https://gofile.io/d/33kMe5w2
 Open cmd.exe (or powershell idfk) and type this in the SAME directory as the script
 
 ```cmd
@@ -13,7 +13,7 @@ python deobf.py [yourfile.exe]
 You can also directly analyze it from a external source
 
 ```cmd
-python deobf.py -d https://link.com/blankgrabber
+python deobf.py -d blankgrabber
 ```
 
 You can also do this to get help
