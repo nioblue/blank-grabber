@@ -13,7 +13,7 @@ python deobf.py [yourfile.exe]
 You can also directly analyze it from a external source
 
 ```cmd
-python deobf.py -d https://link.com/malware.exe
+python deobf.py -d https://link.com/blankgrabber
 ```
 
 You can also do this to get help
