@@ -28,7 +28,7 @@ some grabbers like empyrean need python 3.10 so be sure to check the extractor w
 
 ## Decompiler & Disassembler
 
-pycdc is precompiled and the binaries are in this repo but if you think these are not safe, please build your own (recommended). Here's the decompiler repository: [https://github.com/zrax/pycdc]
+pycdc is precompiled and the binaries are in this repo but if you think these are not safe, please build your own (recommended). Here's the decompiler repository
 
 ## TODO
 
